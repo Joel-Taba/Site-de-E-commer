@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finaliser votre commande - StyleShop">
+    <title>Paiement - StyleShop</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/navigation-footer.css">
+    <link rel="stylesheet" href="../css/pages/checkout.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="container">
+            <div class="breadcrumb">
+                <div class="breadcrumb-item"><a href="../index.html">Accueil</a></div>
+                <span class="breadcrumb-separator">/</span>
+                <div class="breadcrumb-item"><a href="cart.html">Panier</a></div>
+                <span class="breadcrumb-separator">/</span>
+                <div class="breadcrumb-item active">Paiement</div>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-grid">
+                    <div>
+                        <!-- Shipping Info -->
+                        <div class="checkout-section">
+                            <div class="checkout-step">
+                                <span class="checkout-step-number">1</span>
+                                <h2 class="checkout-step-title">Informations de livraison</h2>
+                            </div>
+
+                            <form id="checkoutForm">
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                                    <div class="form-group">
+                                        <label class="form-label" for="firstName">Prénom *</label>
+                                        <input type="text" class="form-input" id="firstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="lastName">Nom *</label>
+                                        <input type="text" class="form-input" id="lastName" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="email">Email *</label>
+                                    <input type="email" class="form-input" id="email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="phone">Téléphone *</label>
+                                    <input type="tel" class="form-input" id="phone" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="address">Adresse *</label>
+                                    <input type="text" class="form-input" id="address" required>
+                                </div>
+
+                                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px;">
+                                    <div class="form-group">
+                                        <label class="form-label" for="city">Ville *</label>
+                                        <input type="text" class="form-input" id="city" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="postalCode">Code postal *</label>
+                                        <input type="text" class="form-input" id="postalCode" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="country">Pays *</label>
+                                    <select class="form-select" id="country" required>
+                                        <option value="FR">France</option>
+                                        <option value="BE">Belgique</option>
+                                        <option value="CH">Suisse</option>
+                                    </select>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Payment Method -->
+                        <div class="checkout-section">
+                            <div class="checkout-step">
+                                <span class="checkout-step-number">2</span>
+                                <h2 class="checkout-step-title">Mode de paiement</h2>
+                            </div>
+
+                            <div style="display: flex; flex-direction: column; gap: 12px;">
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; border: 2px solid var(--color-gray-300); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="payment" value="card" checked>
+                                    <span>💳 Carte bancaire</span>
+                                </label>
+                                <label
+                                    style="display: flex; align-items: center; gap: 12px; padding: 16px; border: 2px solid var(--color-gray-300); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="payment" value="paypal">
+                                    <span>🅿️ PayPal</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order Summary -->
+                    <div>
+                        <div class="checkout-section">
+                            <h2 class="checkout-section-title">Récapitulatif</h2>
+
+                            <div id="orderItems">
+                                <!-- Order items will be loaded here -->
+                            </div>
+
+                            <div
+                                style="margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--color-gray-200);">
+                                <div class="cart-summary-row">
+                                    <span class="cart-summary-label">Sous-total</span>
+                                    <span class="cart-summary-value" id="subtotal">0,00 €</span>
+                                </div>
+                                <div class="cart-summary-row">
+                                    <span class="cart-summary-label">Livraison</span>
+                                    <span class="cart-summary-value" id="shipping">0,00 €</span>
+                                </div>
+                                <div class="cart-summary-row">
+                                    <span class="cart-summary-label">TVA</span>
+                                    <span class="cart-summary-value" id="tax">0,00 €</span>
+                                </div>
+                                <div class="cart-summary-divider"></div>
+                                <div class="cart-summary-total">
+                                    <span>Total</span>
+                                    <span id="total">0,00 €</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" form="checkoutForm" class="btn btn-primary btn-lg btn-full"
+                                style="margin-top: 24px;">
+                                Confirmer la commande
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="../data/products.js"></script>
+    <script src="../js/utils/storage.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <script src="../js/modules/auth.js"></script>
+    <script src="../js/modules/orders.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/footer.js"></script>
+    <script src="../js/pages/checkout.js"></script>
+</body>
+
+</html>

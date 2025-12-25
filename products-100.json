@@ -1,0 +1,2934 @@
+Generated 100 products
+[
+  {
+    "id": "H001",
+    "name": "Chemise Oxford Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 97.99,
+    "originalPrice": 154.24,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Chemise Oxford de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 123,
+    "featured": false,
+    "rating": 4,
+    "reviews": 35
+  },
+  {
+    "id": "H002",
+    "name": "Chemise Lin Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 124.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Chemise Lin de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 26,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 102
+  },
+  {
+    "id": "H003",
+    "name": "Chemise Denim Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 17.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Chemise Denim de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 103,
+    "featured": false,
+    "rating": 4.9,
+    "reviews": 67
+  },
+  {
+    "id": "H004",
+    "name": "Chemise Carreaux Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 58.99,
+    "originalPrice": 93.14,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Chemise Carreaux de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 78,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 53
+  },
+  {
+    "id": "H005",
+    "name": "Chemise Rayée Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 84.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Chemise Rayée de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 146,
+    "featured": true,
+    "rating": 4.5,
+    "reviews": 48
+  },
+  {
+    "id": "H006",
+    "name": "Chemise Slim Fit Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 187.99,
+    "originalPrice": 271.03,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Chemise Slim Fit de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 144,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 39
+  },
+  {
+    "id": "H007",
+    "name": "Chemise Regular Premium",
+    "category": "homme",
+    "subcategory": "chemises",
+    "price": 16.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Chemise Regular de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 11,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 119
+  },
+  {
+    "id": "H008",
+    "name": "Jean Slim Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 107.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Jean Slim de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 72,
+    "featured": false,
+    "rating": 4.9,
+    "reviews": 5
+  },
+  {
+    "id": "H009",
+    "name": "Chino Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 135.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Chino de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 58,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 51
+  },
+  {
+    "id": "H010",
+    "name": "Pantalon Cargo Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 141.99,
+    "originalPrice": 199.84,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Pantalon Cargo de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 111,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 56
+  },
+  {
+    "id": "H011",
+    "name": "Jean Regular Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 152.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Jean Regular de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 148,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 113
+  },
+  {
+    "id": "H012",
+    "name": "Pantalon Jogging Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 35.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Pantalon Jogging de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 41,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 76
+  },
+  {
+    "id": "H013",
+    "name": "Jean Straight Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 149.99,
+    "originalPrice": 219.52,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Jean Straight de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 98,
+    "featured": true,
+    "rating": 4.6,
+    "reviews": 35
+  },
+  {
+    "id": "H014",
+    "name": "Pantalon Costume Premium",
+    "category": "homme",
+    "subcategory": "pantalons",
+    "price": 39.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Pantalon Costume de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 60,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 92
+  },
+  {
+    "id": "H015",
+    "name": "Pull Col Rond Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 40.99,
+    "originalPrice": 53.79,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Pull Col Rond de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 59,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 105
+  },
+  {
+    "id": "H016",
+    "name": "Pull Col V Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 141.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Pull Col V de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 141,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 72
+  },
+  {
+    "id": "H017",
+    "name": "Cardigan Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 183.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Cardigan de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 26,
+    "featured": true,
+    "rating": 4.2,
+    "reviews": 102
+  },
+  {
+    "id": "H018",
+    "name": "Sweat-shirt Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 124.99,
+    "originalPrice": 179.64,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Sweat-shirt de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 11,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 116
+  },
+  {
+    "id": "H019",
+    "name": "Pull Col Roulé Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 45.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Pull Col Roulé de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 142,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 26
+  },
+  {
+    "id": "H020",
+    "name": "Pull Laine Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 103.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Pull Laine de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 142,
+    "featured": false,
+    "rating": 4.3,
+    "reviews": 6
+  },
+  {
+    "id": "H021",
+    "name": "Gilet Premium",
+    "category": "homme",
+    "subcategory": "pulls",
+    "price": 35.99,
+    "originalPrice": 55.95,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Gilet de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 64,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 88
+  },
+  {
+    "id": "H022",
+    "name": "Blazer Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 149.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Blazer de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 38,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 52
+  },
+  {
+    "id": "H023",
+    "name": "Veste Jean Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 31.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Veste Jean de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 96,
+    "featured": false,
+    "rating": 3.9,
+    "reviews": 50
+  },
+  {
+    "id": "H024",
+    "name": "Bomber Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 82.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Bomber de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 133,
+    "featured": false,
+    "rating": 4.7,
+    "reviews": 52
+  },
+  {
+    "id": "H025",
+    "name": "Parka Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 152.99,
+    "originalPrice": 226.74,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Parka de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 10,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 80
+  },
+  {
+    "id": "H026",
+    "name": "Veste Cuir Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 24.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Veste Cuir de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 125,
+    "featured": false,
+    "rating": 4.8,
+    "reviews": 12
+  },
+  {
+    "id": "H027",
+    "name": "Blouson Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 192.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Blouson de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 74,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 72
+  },
+  {
+    "id": "H028",
+    "name": "Veste Costume Premium",
+    "category": "homme",
+    "subcategory": "vestes",
+    "price": 123.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "Veste Costume de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 97,
+    "featured": true,
+    "rating": 3.7,
+    "reviews": 57
+  },
+  {
+    "id": "H029",
+    "name": "T-shirt Basique Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 19.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "T-shirt Basique de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 50,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 106
+  },
+  {
+    "id": "H030",
+    "name": "T-shirt Imprimé Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 29.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "T-shirt Imprimé de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 105,
+    "featured": false,
+    "rating": 4.5,
+    "reviews": 53
+  },
+  {
+    "id": "H031",
+    "name": "Polo Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 124.99,
+    "originalPrice": 187.15,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "Polo de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 55,
+    "featured": true,
+    "rating": 4.4,
+    "reviews": 117
+  },
+  {
+    "id": "H032",
+    "name": "T-shirt Rayé Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 136.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine",
+      "Gris"
+    ],
+    "description": "T-shirt Rayé de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 137,
+    "featured": false,
+    "rating": 4.5,
+    "reviews": 78
+  },
+  {
+    "id": "H033",
+    "name": "Débardeur Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 20.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Débardeur de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 129,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 20
+  },
+  {
+    "id": "H034",
+    "name": "T-shirt Logo Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 119.99,
+    "originalPrice": 157.73,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "T-shirt Logo de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 141,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 91
+  },
+  {
+    "id": "H035",
+    "name": "T-shirt Sport Premium",
+    "category": "homme",
+    "subcategory": "tshirts",
+    "price": 77.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Bleu Marine"
+    ],
+    "description": "T-shirt Sport de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 65,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 118
+  },
+  {
+    "id": "F036",
+    "name": "Robe Florale Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 38.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Robe Florale de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 79,
+    "featured": false,
+    "rating": 4,
+    "reviews": 115
+  },
+  {
+    "id": "F037",
+    "name": "Robe Midi Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 197.99,
+    "originalPrice": 280.06,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Robe Midi de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 122,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 83
+  },
+  {
+    "id": "F038",
+    "name": "Robe Longue Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 171.99,
+    "originalPrice": 254.19,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Robe Longue de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 92,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 94
+  },
+  {
+    "id": "F039",
+    "name": "Robe Cocktail Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 128.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Robe Cocktail de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 32,
+    "featured": false,
+    "rating": 4.9,
+    "reviews": 16
+  },
+  {
+    "id": "F040",
+    "name": "Robe Chemise Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 49.99,
+    "originalPrice": 70.09,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Robe Chemise de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 51,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 90
+  },
+  {
+    "id": "F041",
+    "name": "Robe Soirée Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 170.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Robe Soirée de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 106,
+    "featured": false,
+    "rating": 5,
+    "reviews": 97
+  },
+  {
+    "id": "F042",
+    "name": "Robe Casual Premium",
+    "category": "femme",
+    "subcategory": "robes",
+    "price": 64.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Robe Casual de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 25,
+    "featured": false,
+    "rating": 4.7,
+    "reviews": 47
+  },
+  {
+    "id": "F043",
+    "name": "Blouse Soie Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 161.99,
+    "originalPrice": 210.68,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Blouse Soie de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 125,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 67
+  },
+  {
+    "id": "F044",
+    "name": "Top Dentelle Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 81.99,
+    "originalPrice": 105.81,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Top Dentelle de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 129,
+    "featured": true,
+    "rating": 4.1,
+    "reviews": 21
+  },
+  {
+    "id": "F045",
+    "name": "Chemisier Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 139.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Chemisier de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 141,
+    "featured": false,
+    "rating": 4.9,
+    "reviews": 31
+  },
+  {
+    "id": "F046",
+    "name": "Crop Top Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 162.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Crop Top de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 85,
+    "featured": false,
+    "rating": 4.3,
+    "reviews": 69
+  },
+  {
+    "id": "F047",
+    "name": "Tunique Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 42.99,
+    "originalPrice": 64.47,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Tunique de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 107,
+    "featured": false,
+    "rating": 4.8,
+    "reviews": 60
+  },
+  {
+    "id": "F048",
+    "name": "Top Satin Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 52.99,
+    "originalPrice": 70.31,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Top Satin de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 128,
+    "featured": false,
+    "rating": 4,
+    "reviews": 32
+  },
+  {
+    "id": "F049",
+    "name": "Chemise Femme Premium",
+    "category": "femme",
+    "subcategory": "hauts",
+    "price": 40.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Chemise Femme de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 83,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 61
+  },
+  {
+    "id": "F050",
+    "name": "Jean Taille Haute Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 112.99,
+    "originalPrice": 159.17,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Jean Taille Haute de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 79,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 103
+  },
+  {
+    "id": "F051",
+    "name": "Pantalon Large Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 143.99,
+    "originalPrice": 221.02,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Pantalon Large de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 130,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 38
+  },
+  {
+    "id": "F052",
+    "name": "Jean Skinny Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 39.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Jean Skinny de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 63,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 7
+  },
+  {
+    "id": "F053",
+    "name": "Pantalon Cigarette Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 105.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Pantalon Cigarette de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 28,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 86
+  },
+  {
+    "id": "F054",
+    "name": "Legging Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 173.99,
+    "originalPrice": 278.38,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Legging de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 134,
+    "featured": true,
+    "rating": 4.1,
+    "reviews": 110
+  },
+  {
+    "id": "F055",
+    "name": "Jean Mom Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 102.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Jean Mom de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 137,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 109
+  },
+  {
+    "id": "F056",
+    "name": "Pantalon Fluide Premium",
+    "category": "femme",
+    "subcategory": "pantalons",
+    "price": 37.99,
+    "originalPrice": 55.62,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Pantalon Fluide de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 7,
+    "featured": false,
+    "rating": 4.3,
+    "reviews": 44
+  },
+  {
+    "id": "F057",
+    "name": "Cardigan Long Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 91.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Cardigan Long de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 15,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 46
+  },
+  {
+    "id": "F058",
+    "name": "Pull Cachemire Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 149.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Pull Cachemire de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 12,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 60
+  },
+  {
+    "id": "F059",
+    "name": "Gilet Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 109.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Gilet de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 17,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 76
+  },
+  {
+    "id": "F060",
+    "name": "Pull Mohair Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 138.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Pull Mohair de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 91,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 105
+  },
+  {
+    "id": "F061",
+    "name": "Sweat Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 165.99,
+    "originalPrice": 264.31,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Sweat de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 60,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 66
+  },
+  {
+    "id": "F062",
+    "name": "Pull Oversize Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 91.99,
+    "originalPrice": 137.93,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Pull Oversize de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 9,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 107
+  },
+  {
+    "id": "F063",
+    "name": "Cardigan Court Premium",
+    "category": "femme",
+    "subcategory": "pulls",
+    "price": 77.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Cardigan Court de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 96,
+    "featured": true,
+    "rating": 3.9,
+    "reviews": 49
+  },
+  {
+    "id": "F064",
+    "name": "Jupe Midi Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 88.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Jupe Midi de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 117,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 88
+  },
+  {
+    "id": "F065",
+    "name": "Jupe Crayon Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 34.99,
+    "originalPrice": 42.14,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Jupe Crayon de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 48,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 67
+  },
+  {
+    "id": "F066",
+    "name": "Jupe Plissée Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 99.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Jupe Plissée de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 12,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 62
+  },
+  {
+    "id": "F067",
+    "name": "Jupe Longue Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 60.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Jupe Longue de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 146,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 82
+  },
+  {
+    "id": "F068",
+    "name": "Mini Jupe Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 185.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Mini Jupe de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 13,
+    "featured": true,
+    "rating": 3.7,
+    "reviews": 11
+  },
+  {
+    "id": "F069",
+    "name": "Jupe Évasée Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 70.99,
+    "originalPrice": 113.24,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Jupe Évasée de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 92,
+    "featured": false,
+    "rating": 3.5,
+    "reviews": 29
+  },
+  {
+    "id": "F070",
+    "name": "Jupe Portefeuille Premium",
+    "category": "femme",
+    "subcategory": "jupes",
+    "price": 99.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Jupe Portefeuille de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 102,
+    "featured": false,
+    "rating": 3.9,
+    "reviews": 76
+  },
+  {
+    "id": "F071",
+    "name": "Manteau Laine Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 198.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Manteau Laine de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 62,
+    "featured": true,
+    "rating": 3.7,
+    "reviews": 75
+  },
+  {
+    "id": "F072",
+    "name": "Trench Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 167.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Trench de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 76,
+    "featured": true,
+    "rating": 4,
+    "reviews": 16
+  },
+  {
+    "id": "F073",
+    "name": "Doudoune Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 22.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Doudoune de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 42,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 116
+  },
+  {
+    "id": "F074",
+    "name": "Manteau Long Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 132.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Manteau Long de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 82,
+    "featured": true,
+    "rating": 3.8,
+    "reviews": 29
+  },
+  {
+    "id": "F075",
+    "name": "Veste Tailleur Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 120.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir"
+    ],
+    "description": "Veste Tailleur de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 115,
+    "featured": false,
+    "rating": 5,
+    "reviews": 41
+  },
+  {
+    "id": "F076",
+    "name": "Manteau Court Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 124.99,
+    "originalPrice": 155.84,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose"
+    ],
+    "description": "Manteau Court de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 24,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 36
+  },
+  {
+    "id": "F077",
+    "name": "Parka Femme Premium",
+    "category": "femme",
+    "subcategory": "manteaux",
+    "price": 147.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blanc",
+      "Noir",
+      "Rose",
+      "Bleu"
+    ],
+    "description": "Parka Femme de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 96,
+    "featured": true,
+    "rating": 4.6,
+    "reviews": 74
+  },
+  {
+    "id": "E078",
+    "name": "Ensemble Jogging Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 140.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Ensemble Jogging de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 128,
+    "featured": false,
+    "rating": 4,
+    "reviews": 99
+  },
+  {
+    "id": "E079",
+    "name": "Ensemble Sport Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 199.99,
+    "originalPrice": 310.15,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Ensemble Sport de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 88,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 35
+  },
+  {
+    "id": "E080",
+    "name": "Pyjama Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 162.99,
+    "originalPrice": 215.81,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Pyjama de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 58,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 87
+  },
+  {
+    "id": "E081",
+    "name": "Ensemble Été Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 98.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Ensemble Été de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 10,
+    "featured": false,
+    "rating": 4.5,
+    "reviews": 28
+  },
+  {
+    "id": "E082",
+    "name": "Survêtement Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 107.99,
+    "originalPrice": 148.19,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Survêtement de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 140,
+    "featured": false,
+    "rating": 3.7,
+    "reviews": 101
+  },
+  {
+    "id": "E083",
+    "name": "Ensemble Casual Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 20.99,
+    "originalPrice": 27.25,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Ensemble Casual de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 27,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 115
+  },
+  {
+    "id": "E084",
+    "name": "Ensemble Fête Premium",
+    "category": "enfant",
+    "subcategory": "ensembles",
+    "price": 145.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Ensemble Fête de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 30,
+    "featured": false,
+    "rating": 4.8,
+    "reviews": 77
+  },
+  {
+    "id": "E085",
+    "name": "Robe Princesse Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 120.99,
+    "originalPrice": 175.62,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Robe Princesse de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 65,
+    "featured": false,
+    "rating": 4.1,
+    "reviews": 58
+  },
+  {
+    "id": "E086",
+    "name": "Robe Été Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 193.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Robe Été de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 116,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 88
+  },
+  {
+    "id": "E087",
+    "name": "Robe Cérémonie Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 155.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "Robe Cérémonie de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 130,
+    "featured": true,
+    "rating": 4.9,
+    "reviews": 118
+  },
+  {
+    "id": "E088",
+    "name": "Robe Casual Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 158.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Robe Casual de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 101,
+    "featured": true,
+    "rating": 4.2,
+    "reviews": 5
+  },
+  {
+    "id": "E089",
+    "name": "Robe Tulle Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 133.99,
+    "originalPrice": 166,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Robe Tulle de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 50,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 104
+  },
+  {
+    "id": "E090",
+    "name": "Robe Fleurie Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 46.99,
+    "originalPrice": 64.9,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Robe Fleurie de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 118,
+    "featured": true,
+    "rating": 4.5,
+    "reviews": 55
+  },
+  {
+    "id": "E091",
+    "name": "Robe Coton Premium",
+    "category": "enfant",
+    "subcategory": "robes",
+    "price": 187.99,
+    "originalPrice": 227.05,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Robe Coton de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 17,
+    "featured": false,
+    "rating": 4.8,
+    "reviews": 55
+  },
+  {
+    "id": "E092",
+    "name": "T-shirt Imprimé Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 20.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "T-shirt Imprimé de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 46,
+    "featured": false,
+    "rating": 4.9,
+    "reviews": 28
+  },
+  {
+    "id": "E093",
+    "name": "T-shirt Uni Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 58.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "T-shirt Uni de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 34,
+    "featured": false,
+    "rating": 3.8,
+    "reviews": 97
+  },
+  {
+    "id": "E094",
+    "name": "Polo Enfant Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 160.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Polo Enfant de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 119,
+    "featured": false,
+    "rating": 4.2,
+    "reviews": 118
+  },
+  {
+    "id": "E095",
+    "name": "T-shirt Sport Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 185.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "T-shirt Sport de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 30,
+    "featured": true,
+    "rating": 4.8,
+    "reviews": 8
+  },
+  {
+    "id": "E096",
+    "name": "Débardeur Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 60.99,
+    "originalPrice": 94.24,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Débardeur de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 100,
+    "featured": false,
+    "rating": 3.6,
+    "reviews": 50
+  },
+  {
+    "id": "E097",
+    "name": "T-shirt Personnage Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 168.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "T-shirt Personnage de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 95,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 94
+  },
+  {
+    "id": "E098",
+    "name": "T-shirt Rayé Premium",
+    "category": "enfant",
+    "subcategory": "tshirts",
+    "price": 17.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge",
+      "Vert"
+    ],
+    "description": "T-shirt Rayé de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 124,
+    "featured": true,
+    "rating": 3.8,
+    "reviews": 29
+  },
+  {
+    "id": "E099",
+    "name": "Pantalon Cargo Premium",
+    "category": "enfant",
+    "subcategory": "pantalons",
+    "price": 156.99,
+    "originalPrice": null,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose"
+    ],
+    "description": "Pantalon Cargo de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 69,
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 97
+  },
+  {
+    "id": "E100",
+    "name": "Jean Enfant Premium",
+    "category": "enfant",
+    "subcategory": "pantalons",
+    "price": 95.99,
+    "originalPrice": 129.75,
+    "images": [
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80"
+    ],
+    "sizes": [
+      "3A",
+      "4A",
+      "6A",
+      "8A",
+      "10A",
+      "12A"
+    ],
+    "colors": [
+      "Bleu",
+      "Rose",
+      "Rouge"
+    ],
+    "description": "Jean Enfant de qualité supérieure, parfait pour toutes les occasions. Matière premium et coupe soignée.",
+    "stock": 107,
+    "featured": false,
+    "rating": 4.6,
+    "reviews": 102
+  }
+]

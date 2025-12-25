@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connexion - StyleShop">
+    <title>Connexion - StyleShop</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/navigation-footer.css">
+    <link rel="stylesheet" href="../css/pages/auth.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="auth-container">
+            <div class="container">
+                <div class="auth-card">
+                    <div class="auth-header">
+                        <div class="auth-logo">S</div>
+                        <h1 class="auth-title">Connexion</h1>
+                        <p class="auth-subtitle">Bienvenue ! Connectez-vous à votre compte</p>
+                    </div>
+
+                    <form class="auth-form" id="loginForm">
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" class="form-input" id="email" placeholder="votre@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="password">Mot de passe</label>
+                            <input type="password" class="form-input" id="password" placeholder="••••••••" required>
+                        </div>
+
+                        <div class="form-group"
+                            style="display: flex; align-items: center; justify-content: space-between;">
+                            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                                <input type="checkbox" id="remember">
+                                <span style="font-size: 14px;">Se souvenir de moi</span>
+                            </label>
+                            <a href="#" style="font-size: 14px; color: var(--color-primary);">Mot de passe oublié ?</a>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            Se connecter
+                        </button>
+                    </form>
+
+                    <div class="auth-footer">
+                        Pas encore de compte ? <a href="register.html">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="../data/products.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/utils/storage.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <script src="../js/modules/auth.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/footer.js"></script>
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const submitButton = loginForm.querySelector('button[type="submit"]');
+
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const rememberMe = document.getElementById('remember').checked;
+
+            // Disable button and show loading state
+            submitButton.disabled = true;
+            submitButton.textContent = 'Connexion en cours...';
+
+            try {
+                const response = await api.login(email, password, rememberMe);
+
+                if (response.success) {
+                    // Store user data
+                    localStorage.setItem('user', JSON.stringify(response.user));
+
+                    // Redirect to original page or home
+                    const redirect = new URLSearchParams(window.location.search).get('redirect');
+                    window.location.href = redirect || '../index.html';
+                } else {
+                    alert('Erreur de connexion: ' + (response.message || 'Email ou mot de passe incorrect'));
+                    submitButton.disabled = false;
+                    submitButton.textContent = 'Se connecter';
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                alert('Erreur de connexion: ' + error.message);
+                submitButton.disabled = false;
+                submitButton.textContent = 'Se connecter';
+            }
+        });
+
+
+        // Auto-login with remember token on page load (non-blocking)
+        (async () => {
+            // Only try auto-login if not already authenticated
+            if (!api.isAuthenticated()) {
+                const success = await api.autoLogin();
+                if (success) {
+                    window.location.href = '../index.html';
+                }
+            }
+        })();
+    </script>
+</body>
+
+</html>

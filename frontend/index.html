@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StyleShop - Votre destination mode pour toute la famille. Vêtements de qualité pour homme, femme et enfant.">
+  <meta name="keywords" content="vêtements, mode, homme, femme, enfant, shopping, e-commerce">
+  <title>StyleShop - Mode pour Toute la Famille</title>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/navigation-footer.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header></header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">Nouvelle Collection</span>
+          <h1 class="hero-title">Découvrez la Mode qui Vous Ressemble</h1>
+          <p class="hero-subtitle">
+            Des vêtements de qualité pour toute la famille. Explorez notre collection et trouvez votre style unique.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/catalog.html" class="btn btn-secondary btn-lg">
+              Découvrir la Collection
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor">
+                <path d="M5 10h10M10 5l5 5-5 5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#categories" class="btn btn-outline btn-lg" style="border-color: white; color: white;">
+              Explorer les Catégories
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Collections</span>
+          <h2 class="section-title">Nos Catégories</h2>
+          <p class="section-subtitle">
+            Découvrez nos collections soigneusement sélectionnées pour chaque membre de la famille
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- Men's Category -->
+          <a href="pages/catalog.html?category=homme" class="category-card">
+            <div class="category-card-bg"></div>
+            <div class="category-card-overlay">
+              <h3 class="category-card-title">Homme</h3>
+              <p class="category-card-subtitle">Style et élégance au masculin</p>
+              <span class="category-card-link">
+                Découvrir
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor">
+                  <path d="M5 10h10M10 5l5 5-5 5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Women's Category -->
+          <a href="pages/catalog.html?category=femme" class="category-card">
+            <div class="category-card-bg"></div>
+            <div class="category-card-overlay">
+              <h3 class="category-card-title">Femme</h3>
+              <p class="category-card-subtitle">Élégance et raffinement</p>
+              <span class="category-card-link">
+                Découvrir
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor">
+                  <path d="M5 10h10M10 5l5 5-5 5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Kids Category -->
+          <a href="pages/catalog.html?category=enfant" class="category-card">
+            <div class="category-card-bg"></div>
+            <div class="category-card-overlay">
+              <h3 class="category-card-title">Enfant</h3>
+              <p class="category-card-subtitle">Confort et style pour les petits</p>
+              <span class="category-card-link">
+                Découvrir
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor">
+                  <path d="M5 10h10M10 5l5 5-5 5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section" style="background-color: var(--color-gray-50);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Sélection</span>
+          <h2 class="section-title">Produits Vedettes</h2>
+          <p class="section-subtitle">
+            Nos coups de cœur de la saison, sélectionnés avec soin pour vous
+          </p>
+        </div>
+
+        <div class="grid grid-4" id="featuredProducts">
+          <!-- Products will be loaded here by JavaScript -->
+        </div>
+
+        <div class="text-center mt-8">
+          <a href="pages/catalog.html" class="btn btn-primary btn-lg">
+            Voir Tous les Produits
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor">
+                <path d="M4 12l12-8 12 8v14a2 2 0 01-2 2H6a2 2 0 01-2-2V12z" stroke-width="2"/>
+                <path d="M12 28V16h8v12" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Livraison Gratuite</h3>
+            <p class="feature-text">
+              Profitez de la livraison gratuite pour toute commande supérieure à 100€
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor">
+                <path d="M28 16c0 6.627-5.373 12-12 12S4 22.627 4 16 9.373 4 16 4s12 5.373 12 12z" stroke-width="2"/>
+                <path d="M16 8v8l4 4" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Retours 30 Jours</h3>
+            <p class="feature-text">
+              Changez d'avis ? Retournez vos articles sous 30 jours sans frais
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor">
+                <rect x="4" y="8" width="24" height="16" rx="2" stroke-width="2"/>
+                <path d="M4 14h24M10 20h4" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Paiement Sécurisé</h3>
+            <p class="feature-text">
+              Vos transactions sont 100% sécurisées avec notre système de paiement
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" style="background-color: var(--color-background);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Témoignages</span>
+          <h2 class="section-title">Ce Que Disent Nos Clients</h2>
+          <p class="section-subtitle">
+            Des milliers de clients satisfaits nous font confiance
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Excellente qualité et livraison rapide ! Je recommande vivement StyleShop pour toute la famille."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SM</div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Sophie Martin</div>
+                <div class="testimonial-role">Cliente fidèle</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Des vêtements de qualité à des prix abordables. Le service client est au top !"
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JD</div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Jean Dupont</div>
+                <div class="testimonial-role">Client depuis 2023</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "J'adore la collection enfant ! Mes enfants sont ravis et les vêtements tiennent bien au lavage."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">ML</div>
+              <div class="testimonial-info">
+                <div class="testimonial-name">Marie Laurent</div>
+                <div class="testimonial-role">Maman de 2 enfants</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="contact">
+      <div class="container">
+        <h2 class="newsletter-title">Restez Informé</h2>
+        <p class="newsletter-text">
+          Inscrivez-vous à notre newsletter et recevez 10% de réduction sur votre première commande
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input 
+            type="email" 
+            class="newsletter-input" 
+            placeholder="Votre adresse email"
+            required
+          >
+          <button type="submit" class="btn btn-secondary btn-lg">
+            S'inscrire
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer></footer>
+
+  <!-- Scripts -->
+  <script src="data/products.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/modules/cart.js"></script>
+  <script src="js/modules/auth.js"></script>
+  <script src="js/components/navigation.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

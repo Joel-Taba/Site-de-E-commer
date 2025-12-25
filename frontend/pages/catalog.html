@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Catalogue StyleShop - Découvrez notre collection complète de vêtements pour homme, femme et enfant.">
+    <title>Catalogue - StyleShop</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/navigation-footer.css">
+    <link rel="stylesheet" href="../css/pages/catalog.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header></header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Catalog Header -->
+        <section class="catalog-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <div class="breadcrumb-item"><a href="../index.html">Accueil</a></div>
+                    <span class="breadcrumb-separator">/</span>
+                    <div class="breadcrumb-item active" id="breadcrumbCategory">Catalogue</div>
+                </div>
+                <h1 class="catalog-title" id="catalogTitle">Notre Catalogue</h1>
+                <p class="catalog-subtitle" id="catalogSubtitle">
+                    Découvrez notre sélection de vêtements de qualité
+                </p>
+            </div>
+        </section>
+
+        <!-- Catalog Content -->
+        <div class="container">
+            <div class="catalog-container">
+                <!-- Filters Sidebar (Desktop) -->
+                <aside class="filters-sidebar hide-mobile">
+                    <div class="filters-header">
+                        <h2 class="filters-title">Filtres</h2>
+                        <button class="filters-clear" id="clearFilters">Effacer tout</button>
+                    </div>
+
+                    <!-- Category Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">Catégorie</h3>
+                        <div class="filter-options" id="categoryFilters">
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="all" checked>
+                                <span>Tous les produits</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="homme">
+                                <span>Homme</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="femme">
+                                <span>Femme</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="radio" name="category" value="enfant">
+                                <span>Enfant</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">Prix</h3>
+                        <div class="price-range">
+                            <input type="number" class="price-input" id="minPrice" placeholder="Min" min="0">
+                            <span class="price-separator">-</span>
+                            <input type="number" class="price-input" id="maxPrice" placeholder="Max" min="0">
+                        </div>
+                    </div>
+
+                    <!-- Size Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">Taille</h3>
+                        <div class="filter-options" id="sizeFilters">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Color Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">Couleur</h3>
+                        <div class="filter-options" id="colorFilters">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Products Section -->
+                <section class="products-section">
+                    <!-- Toolbar -->
+                    <div class="products-toolbar">
+                        <div class="products-count">
+                            <strong id="productCount">0</strong> produits trouvés
+                        </div>
+                        <div class="products-sort">
+                            <label class="sort-label" for="sortSelect">Trier par:</label>
+                            <select class="sort-select" id="sortSelect">
+                                <option value="default">Par défaut</option>
+                                <option value="price-asc">Prix croissant</option>
+                                <option value="price-desc">Prix décroissant</option>
+                                <option value="name-asc">Nom A-Z</option>
+                                <option value="name-desc">Nom Z-A</option>
+                                <option value="rating">Meilleures notes</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be loaded here by JavaScript -->
+                    </div>
+
+                    <!-- No Results -->
+                    <div class="no-results hidden" id="noResults">
+                        <div class="no-results-icon">🔍</div>
+                        <h3 class="no-results-title">Aucun produit trouvé</h3>
+                        <p class="no-results-text">
+                            Essayez de modifier vos filtres ou parcourez toutes nos catégories
+                        </p>
+                        <button class="btn btn-primary" id="clearFiltersBtn">Effacer les filtres</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- Mobile Filter Toggle -->
+    <button class="filter-toggle" id="filterToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M3 6h18M8 12h8M10 18h4" stroke-width="2" stroke-linecap="round" />
+        </svg>
+    </button>
+
+    <!-- Mobile Filters Overlay -->
+    <div class="filters-overlay" id="filtersOverlay"></div>
+    <div class="filters-mobile" id="filtersMobile">
+        <div class="filters-mobile-header">
+            <h2 class="filters-title">Filtres</h2>
+            <button class="filters-mobile-close" id="filtersMobileClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M6 6l12 12M18 6L6 18" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+        <!-- Same filters as desktop will be cloned here -->
+    </div>
+
+    <!-- Scripts -->
+    <script src="../data/products.js"></script>
+    <script src="../js/utils/storage.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <script src="../js/modules/auth.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/footer.js"></script>
+    <script src="../js/pages/catalog.js"></script>
+</body>
+
+</html>

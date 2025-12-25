@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez-nous - StyleShop">
+    <title>Contact - StyleShop</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/navigation-footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="container" style="padding: 80px 0;">
+            <h1 style="font-size: 48px; font-family: var(--font-display); text-align: center; margin-bottom: 24px;">
+                Contactez-nous</h1>
+            <p
+                style="text-align: center; color: var(--color-gray-600); margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Notre équipe est à votre disposition pour répondre à toutes vos questions
+            </p>
+
+            <div style="display: grid; grid-template-columns: 1fr; gap: 48px; max-width: 1000px; margin: 0 auto;">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px;">
+                    <div
+                        style="background: var(--color-white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-md); text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 16px;">📧</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;">Email</h3>
+                        <p style="color: var(--color-gray-600);">contact@styleshop.fr</p>
+                    </div>
+
+                    <div
+                        style="background: var(--color-white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-md); text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 16px;">📞</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;">Téléphone</h3>
+                        <p style="color: var(--color-gray-600);">01 23 45 67 89</p>
+                    </div>
+
+                    <div
+                        style="background: var(--color-white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-md); text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 16px;">📍</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;">Adresse</h3>
+                        <p style="color: var(--color-gray-600);">123 Rue de la Mode<br>75001 Paris, France</p>
+                    </div>
+                </div>
+
+                <div
+                    style="background: var(--color-white); padding: 48px; border-radius: 16px; box-shadow: var(--shadow-md);">
+                    <h2 style="font-size: 24px; font-weight: 600; margin-bottom: 24px;">Envoyez-nous un message</h2>
+                    <form>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
+                            <div class="form-group">
+                                <label class="form-label">Prénom</label>
+                                <input type="text" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Nom</label>
+                                <input type="text" class="form-input" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-textarea" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="../data/products.js"></script>
+    <script src="../js/utils/storage.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <script src="../js/modules/auth.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/footer.js"></script>
+</body>
+
+</html>

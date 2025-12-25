@@ -1,0 +1,175 @@
+/* ===================================
+   E-COMMERCE - RESPONSIVE STYLESHEET
+   Mobile-First Responsive Design
+   =================================== */
+
+/* ===================================
+   MOBILE FIRST (< 768px)
+   Base styles are mobile by default
+   =================================== */
+
+/* ===================================
+   TABLET (768px - 1024px)
+   =================================== */
+@media (min-width: 768px) {
+
+    /* Typography */
+    h1 {
+        font-size: var(--text-5xl);
+    }
+
+    h2 {
+        font-size: var(--text-4xl);
+    }
+
+    h3 {
+        font-size: var(--text-3xl);
+    }
+
+    /* Container */
+    .container {
+        padding: 0 var(--space-6);
+    }
+
+    /* Grid - 2 columns on tablet */
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Product Card */
+    .product-card-img-wrapper {
+        height: 350px;
+    }
+
+    /* Sections */
+    .section {
+        padding: var(--space-20) 0;
+    }
+}
+
+/* ===================================
+   DESKTOP (> 1024px)
+   =================================== */
+@media (min-width: 1024px) {
+
+    /* Container */
+    .container {
+        padding: 0 var(--space-8);
+    }
+
+    /* Grid - Full columns on desktop */
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Product Card */
+    .product-card-img-wrapper {
+        height: 320px;
+    }
+}
+
+/* ===================================
+   LARGE DESKTOP (> 1280px)
+   =================================== */
+@media (min-width: 1280px) {
+    .product-card-img-wrapper {
+        height: 350px;
+    }
+}
+
+/* ===================================
+   MOBILE SPECIFIC STYLES
+   =================================== */
+@media (max-width: 767px) {
+
+    /* Hide on mobile */
+    .hide-mobile {
+        display: none !important;
+    }
+
+    /* Full width buttons on mobile */
+    .btn-mobile-full {
+        width: 100%;
+    }
+
+    /* Stack flex items on mobile */
+    .flex-mobile-col {
+        flex-direction: column;
+    }
+
+    /* Single column grid on mobile */
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    /* Smaller spacing on mobile */
+    .section {
+        padding: var(--space-12) 0;
+    }
+
+    /* Modal full screen on mobile */
+    .modal {
+        max-width: 100%;
+        max-height: 100vh;
+        border-radius: 0;
+    }
+
+    /* Product card adjustments */
+    .product-card-img-wrapper {
+        height: 280px;
+    }
+}
+
+/* ===================================
+   TABLET AND UP
+   =================================== */
+@media (min-width: 768px) {
+
+    /* Show only on tablet and up */
+    .show-tablet-up {
+        display: block !important;
+    }
+
+    .hide-tablet-up {
+        display: none !important;
+    }
+}
+
+/* ===================================
+   DESKTOP ONLY
+   =================================== */
+@media (min-width: 1024px) {
+    .show-desktop {
+        display: block !important;
+    }
+
+    .hide-desktop {
+        display: none !important;
+    }
+}
+
+/* ===================================
+   PRINT STYLES
+   =================================== */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+}

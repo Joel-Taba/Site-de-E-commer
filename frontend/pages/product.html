@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Détails du produit - StyleShop">
+    <title>Produit - StyleShop</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/navigation-footer.css">
+    <link rel="stylesheet" href="../css/pages/product.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="container">
+            <div class="breadcrumb">
+                <div class="breadcrumb-item"><a href="../index.html">Accueil</a></div>
+                <span class="breadcrumb-separator">/</span>
+                <div class="breadcrumb-item"><a href="catalog.html">Catalogue</a></div>
+                <span class="breadcrumb-separator">/</span>
+                <div class="breadcrumb-item active" id="breadcrumbProduct">Produit</div>
+            </div>
+
+            <div class="product-detail-container">
+                <div class="product-detail-grid">
+                    <!-- Image Gallery -->
+                    <div class="product-gallery">
+                        <div class="product-main-image" id="mainImage">
+                            <img src="" alt="" id="mainImageImg">
+                        </div>
+                        <div class="product-thumbnails" id="thumbnails">
+                            <!-- Thumbnails will be loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="product-info">
+                        <span class="product-category-badge" id="categoryBadge">Catégorie</span>
+                        <h1 class="product-title" id="productTitle">Nom du produit</h1>
+
+                        <div class="product-rating">
+                            <span class="product-stars" id="productStars">★★★★★</span>
+                            <span class="product-reviews" id="productReviews">(0 avis)</span>
+                        </div>
+
+                        <div class="product-price-section">
+                            <div class="product-price">
+                                <span class="product-price-current" id="currentPrice">0,00 €</span>
+                                <span class="product-price-original hidden" id="originalPrice">0,00 €</span>
+                            </div>
+                            <div id="discountBadge"></div>
+                            <div class="product-stock" id="stockStatus">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 0a8 8 0 110 16A8 8 0 018 0zm3.5 5.5l-4.5 4.5-2-2" stroke="white"
+                                        stroke-width="1.5" fill="none" />
+                                </svg>
+                                <span>En stock</span>
+                            </div>
+                        </div>
+
+                        <!-- Size Selector -->
+                        <div class="size-selector">
+                            <label class="size-selector-label">Taille</label>
+                            <div class="size-options" id="sizeOptions">
+                                <!-- Size options will be loaded here -->
+                            </div>
+                        </div>
+
+                        <!-- Color Selector -->
+                        <div class="color-selector">
+                            <label class="color-selector-label">Couleur</label>
+                            <div class="color-options" id="colorOptions">
+                                <!-- Color options will be loaded here -->
+                            </div>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="quantity-section">
+                            <label class="quantity-label">Quantité</label>
+                            <div class="quantity-selector">
+                                <button class="quantity-btn" id="decreaseQty">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <path d="M4 8h8" stroke-width="2" stroke-linecap="round" />
+                                    </svg>
+                                </button>
+                                <input type="number" class="quantity-input" id="quantity" value="1" min="1" max="99"
+                                    readonly>
+                                <button class="quantity-btn" id="increaseQty">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor">
+                                        <path d="M8 4v8M4 8h8" stroke-width="2" stroke-linecap="round" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-lg" id="addToCartBtn" style="flex: 1;">
+                                Ajouter au panier
+                            </button>
+                            <button class="add-to-wishlist-btn" title="Ajouter aux favoris">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="product-description">
+                            <h3>Description</h3>
+                            <p id="productDescription">Description du produit...</p>
+                        </div>
+
+                        <!-- Features -->
+                        <div class="product-features">
+                            <h3>Caractéristiques</h3>
+                            <ul>
+                                <li>Livraison gratuite dès 100€ d'achat</li>
+                                <li>Retours gratuits sous 30 jours</li>
+                                <li>Paiement sécurisé</li>
+                                <li>Service client disponible 7j/7</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Related Products -->
+                <div class="related-products">
+                    <h2 class="related-products-title">Produits Similaires</h2>
+                    <div class="grid grid-4" id="relatedProducts">
+                        <!-- Related products will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="../data/products.js"></script>
+    <script src="../js/utils/storage.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <script src="../js/modules/auth.js"></script>
+    <script src="../js/components/navigation.js"></script>
+    <script src="../js/components/footer.js"></script>
+    <script src="../js/pages/product.js"></script>
+</body>
+
+</html>

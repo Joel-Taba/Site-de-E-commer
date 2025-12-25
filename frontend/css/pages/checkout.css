@@ -1,0 +1,103 @@
+/* ===================================
+   CHECKOUT PAGE STYLES
+   =================================== */
+
+.checkout-container {
+    padding: var(--space-8) 0;
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+    .checkout-grid {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.checkout-section {
+    background-color: var(--color-white);
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--space-6);
+}
+
+.checkout-section-title {
+    font-size: var(--text-xl);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--space-6);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-gray-200);
+}
+
+.checkout-step {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.checkout-step-number {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--radius-full);
+    font-weight: var(--font-bold);
+}
+
+.checkout-step-title {
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+}
+
+.order-summary-item {
+    display: flex;
+    gap: var(--space-4);
+    padding: var(--space-4) 0;
+    border-bottom: 1px solid var(--color-gray-200);
+}
+
+.order-summary-item:last-child {
+    border-bottom: none;
+}
+
+.order-summary-image {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.order-summary-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-summary-details {
+    flex: 1;
+}
+
+.order-summary-name {
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--space-1);
+}
+
+.order-summary-meta {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    margin-bottom: var(--space-1);
+}
+
+.order-summary-price {
+    font-weight: var(--font-semibold);
+    color: var(--color-primary);
+}
